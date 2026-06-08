@@ -1,6 +1,7 @@
 {
-  "name": "secure-doc-diff",
+  "name": "snapdiff-pro",
   "version": "0.1.0",
+  "description": "SnapDiff Pro - Instant, secure, 100% client-side document comparison tool.",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,12 +10,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@stripe/stripe-js": "^9.7.0",
     "diff": "^9.0.0",
     "lucide-react": "^1.17.0",
     "mammoth": "^1.12.0",
     "next": "16.2.7",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "stripe": "^22.2.0",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
